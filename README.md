@@ -1,36 +1,67 @@
-Assignment
+# Kotlin Assignment 1
 
-Course Code: MWD3B (Android)
-Course Name: Android Development
-Assignment: Assignment 1
+**Course Code:** MWD3B (Android)  
+**Course Name:** Android Development  
+**Assignment:** Assignment 1
 
-Materials and Resources
+## Overview
 
-Textbook:
-Book 1: Wenderlich, R. (2021). Kotlin Apprentice. Kodeco.
+This project contains solutions to four Kotlin code challenges focusing on fundamental language concepts including functions, lambdas, and recursion.
 
-Software:
-IntelliJ IDEA, Git
+## Project Structure
 
-Assignment Description
+```
+KotlinAssignment1/
+├── src/
+│   └── main/
+│       └── kotlin/
+│           └── Challenges.kt
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
 
-During this week, you explored the fundamental components of the Kotlin language, including lambdas. In this assignment, you’ll apply these concepts by solving some code challenges using Kotlin.
+## Challenges
 
-Assignment Steps
-Activity Steps
+### Challenge A: Sum of Integers
+Function `sumIntegers(max: Int)` - Adds integers starting at 1 up to a specified maximum.
+- **Example:** `sumIntegers(5)` returns `15` (1 + 2 + 3 + 4 + 5)
 
-Create a new project in IntelliJ IDEA.
-Ensure that this new project is part of a Git repo called KotlinAssignment1 that uses GitHub as the origin.
+### Challenge B: Iterative Factorial
+Function `factorialIterative(n: Int)` - Finds the factorial of a specified integer using iteration.
+- **Example:** `factorialIterative(5)` returns `120` (5 × 4 × 3 × 2 × 1)
 
-Solve the following code challenges within your project (commenting your code appropriately, leveraging online or AI resources where necessary):
+### Challenge C: Lambda Factorial
+Function `factorialLambda(n: Int)` - Rewritten factorial function using lambda expressions with `fold`.
+- **Example:** `factorialLambda(5)` returns `120`
 
-A. Create a function that adds (sums) integers starting at 1 up to a specified maximum
-B. Create an iterative function that finds the factorial of a specified integer
-C. Rewrite the function in B. using a lambda expression
-D. Convert the function in B. to a recursive function
+### Challenge D: Recursive Factorial
+Function `factorialRecursive(n: Int)` - Factorial function implemented recursively.
+- **Example:** `factorialRecursive(5)` returns `120`
 
-Next, ensure that your most recent changes are committed and pushed to your GitHub repo.
+## Running the Project
 
-Send your instructor the link to your GitHub repository
-(https://github.com/username/KotlinAssignment1.git
-) via Microsoft Teams or email.
+To run the project from the command line:
+
+```bash
+./gradlew run
+```
+
+## Implementation Details
+
+All functions include:
+- Appropriate error handling (e.g., negative number validation for factorials)
+- Comprehensive inline documentation
+- Example usage in the `main()` function
+- Edge case handling (e.g., factorial of 0 = 1)
+
+## Technologies Used
+
+- **Language:** Kotlin
+- **Build Tool:** Gradle
+- **JVM Target:** 11
+
+## References
+
+- Wenderlich, R. (2021). Kotlin Apprentice. Kodeco.
+- Kotlin Official Documentation: https://kotlinlang.org/docs/
